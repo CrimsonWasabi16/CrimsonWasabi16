@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey all, I'm CrimsonWasabi16 🌱
 
-<!--
-**CrimsonWasabi16/CrimsonWasabi16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer. Learning, building, repeating.
 
-Here are some ideas to get you started:
+> Hello world, I'm a web developer. Into skateboarding and reading papers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+
+- distributed systems
+- self-hosting
+- clean code
+
+### Away from the keyboard
+
+- Enjoys calligraphy
+- Usually outside when the weather cooperates
+
+### Daily drivers
+
+- Go & Docker, R, Perl, Kotlin, Rust & WebAssembly, Julia, Elixir
+
+### Spoken languages
+
+- Native Greek, fluent Catalan
